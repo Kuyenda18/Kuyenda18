@@ -42,11 +42,7 @@ My goal is to continuously strengthen my monitoring, investigation, and detectio
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash)
 
-### Tools
 
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![VMware](https://img.shields.io/badge/VMware-607078?style=for-the-badge&logo=vmware)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
 
 ---
 
