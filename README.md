@@ -12,57 +12,14 @@
 
 ## About Me
 
-- Information Security student
-- Interested in SOC, Incident Response, DFIR and Threat Detection
-- Building hands-on security labs using Elastic Stack and Fleet
-- Active CTF player focusing on Web, Forensics, Reverse Engineering and Pwn
-- Learning malware analysis and detection engineering
+## 👨‍💻 About Me
+
+Hi! I'm Phạm Hoàng Phát (aka Kuyenda), an Information Security student at VKU with a strong interest in Security Operations, Threat Detection, and Incident Response. I enjoy building hands-on SOC labs using Elastic Stack, analyzing security events across Windows and Linux environments, and developing detection use cases based on real-world attack techniques.
+
+My goal is to continuously strengthen my monitoring, investigation, and detection engineering skills to become a Security Operations Center (SOC) Analyst.
 
 ---
 
-## Current Projects
-
-### SOC Tier 1 ELK Fleet Lab
-
-- Elastic Stack
-- Fleet Server
-- Windows Endpoint
-- Linux Endpoint
-- Web/WAF Endpoint
-- Detection Rules
-- Security Dashboards
-- Alert Triage
-
-🔗 Repository:
-
-https://github.com/Kuyenda18/SOC-Tier1-ELK-Fleet-Lab
-
----
-
-### Memory Forensics Automation
-
-- Volatility3
-- Memory Analysis
-- Automated Investigation Workflow
-- n8n Integration
-
-🔗 Repository:
-
-https://github.com/Kuyenda18/n8n-volatility-memory-forensics-automation
-
----
-
-### Registry Memory Analysis
-
-- Volatility3
-- Windows Registry Forensics
-- Memory Investigation
-
-🔗 Repository:
-
-https://github.com/Kuyenda18/volatility3-registry-memory-analysis
-
----
 
 ## Skills
 
