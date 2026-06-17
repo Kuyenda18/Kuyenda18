@@ -1,6 +1,6 @@
 <div align="center">
 
-# Heinrich von Ost
+# Hello ^^ I'm Pham Hoang Phat
 
 ### Cybersecurity Student | SOC Analyst Aspirant | DFIR Enthusiast | CTF Player
 
@@ -72,7 +72,6 @@ https://github.com/Kuyenda18/volatility3-registry-memory-analysis
 ![Sysmon](https://img.shields.io/badge/Sysmon-Microsoft?style=for-the-badge)
 ![Volatility](https://img.shields.io/badge/Volatility-Forensics-blue?style=for-the-badge)
 ![Wireshark](https://img.shields.io/badge/Wireshark-Network-blue?style=for-the-badge)
-![Suricata](https://img.shields.io/badge/Suricata-IDS-orange?style=for-the-badge)
 
 ### Operating Systems
 
@@ -116,8 +115,8 @@ https://github.com/Kuyenda18/volatility3-registry-memory-analysis
 
 ## Contact
 
-- Email: YOUR_EMAIL
-- LinkedIn: YOUR_LINKEDIN
+- Email: hoangphatfw@gmail.com
+- LinkedIn: https://www.linkedin.com/in/kydphat18
 
 ---
 
