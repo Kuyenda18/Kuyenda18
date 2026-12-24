@@ -2,7 +2,7 @@
 
 # Hello ^^ I'm Pham Hoang Phat
 
-### Cybersecurity Student | SOC Analyst Aspirant | DFIR Enthusiast | CTF Player
+### C̶y̶b̶e̶r̶s̶e̶c̶u̶r̶i̶t̶y̶ ̶S̶t̶u̶d̶e̶n̶t̶ ̶|̶ ̶S̶O̶C̶ ̶A̶n̶a̶l̶y̶s̶t̶ ̶A̶s̶p̶i̶r̶a̶n̶t̶ ̶|̶ ̶D̶F̶I̶R̶ ̶E̶n̶t̶h̶u̶s̶i̶a̶s̶t̶ ̶|̶ ̶C̶T̶F̶ ̶P̶l̶a̶y̶e̶r̶
 
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=600&size=24&pause=1000&color=00C7FF&center=true&vCenter=true&width=700&lines=Cybersecurity+Student;SOC+%26+DFIR+Enthusiast;CTF+Player;Blue+Team+Focused;Building+Detection+Labs+and+Automation" />
 
